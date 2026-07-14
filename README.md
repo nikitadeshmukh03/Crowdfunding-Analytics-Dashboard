@@ -123,7 +123,7 @@ The dashboard helps users:
 
 ---
 
-## 8. Business Impact & Insights
+## 7. Business Impact & Insights
 
 This project helps:
 
@@ -136,7 +136,7 @@ This project helps:
 
 ---
 
-## 9. Key Insights
+## 8. Key Insights
 
 Some major findings include:
 
